@@ -16,7 +16,7 @@ Sebastian David Nariño Martinez
 
 Un poco sobre mi; tengo 19 años actualmente curso 4 semestres del pregrado de ingeniera de sistemas en la universidad javeriana, soy de Bogotá y vivo con mi familia en ella; soy alguien bastante disciplinado y aplicado con en general, siempre apunto a la perfección; en otros aspectos me apasiona cosas relacionadas con el diseño y el arte; un dato curioso mío es que no me gusta la comida de mar.
  ㅤ
-Mi rol dentro del proyecto es el **Líder** de este, mis responsabilidades generales estáran enfocadas en administrar todas las tareas y avances que se estén llevando a cabo dentro del desarrollo del proyecto siempre escuchando y coordinando de la mejor manera al equipo para el éxito del proyecto
+Mi rol dentro del proyecto es el **Líder** de este, mis responsabilidades generales estarán enfocadas en administrar todas las tareas y avances que se estén llevando a cabo dentro del desarrollo del proyecto siempre escuchando y coordinando de la mejor manera al equipo para el éxito del proyecto
 
 
 ***
@@ -26,7 +26,10 @@ Maria de los Angeles de la Rosa **Arquitectura**
 
 
 ***
-Juan David Torres Chaparro **Desarrollo**
+Juan David Torres Chaparro 
+**Desarrollo**
+![MSJS](https://github.com/sebasna14/ProyectoFSW1/assets/125290771/4b7ca7d8-eb91-424e-b642-0e96a67d5e8d)
+
 
 ***
 
