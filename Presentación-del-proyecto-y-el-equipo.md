@@ -19,6 +19,27 @@ Un poco sobre mi; tengo 19 años actualmente curso 4 semestres del pregrado de i
 Mi rol dentro del proyecto es el **Líder** de este, mis responsabilidades generales estáran enfocadas en administrar todas las tareas y avances que se estén llevando a cabo dentro del desarrollo del proyecto siempre escuchando y coordinando de la mejor manera al equipo para el éxito del proyecto
 
 
-Maria de los Angeles de la Rosa
+***
+
+Maria de los Angeles de la Rosa **Arquitectura**
+
+
+
+***
+Juan David Torres Chaparro **Desarrollo**
+
+***
+
+Sebastian Andres Rodríguez Perez **Configuracion y Calidad**
+
+
+
+***
+
+Esta ha sido la presentación de nuestro equipo de trabajo con nuestras respectivas responsabilidades y roles dentro del proyecto mas adelante, se elaborara mas la idea de nuestro aplicativo MExplorer Gracias!!
+
+
+
+
 
 
