@@ -31,6 +31,8 @@ Juan David Torres Chaparro
 
 ![MSJS](https://github.com/sebasna14/ProyectoFSW1/assets/125290771/a86b926c-be37-4f9c-b688-c0913c30c484)
 
+Tengo 20 años y actualmente me encuentro cursando 4to semestre de ingeniería de sistemas en la Universidad Javeriana, nací y me críe en Bogotá y actualmente vivo con mi madre y hermana, aunque la mayor parte de mi tiempo me la pasó en la universidad, asi que se puede decir que a veces paso a visitarlas. Me gusta bastante programar e intentar tener ideas innovadoras, aunque todavía no me ha llega la idea de millón de dólares, soy bastante procrastinador; sin embargo, cuando me enfoco a trabajar soy eficiente, en este proyecto, mi rol se centrara en el desarrollo del mismo, y mis responsabilidades serán tener todo a tiempo y ser responsable tanto de la documentación del proyecto como del código que trabajemos.
+
 
 ***
 
