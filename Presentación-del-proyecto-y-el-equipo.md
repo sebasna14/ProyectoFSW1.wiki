@@ -28,7 +28,7 @@ Maria de los Angeles de la Rosa **Arquitectura**
 ***
 Juan David Torres Chaparro 
 **Desarrollo**
-![MSJS](https://github.com/sebasna14/ProyectoFSW1/assets/125290771/4b7ca7d8-eb91-424e-b642-0e96a67d5e8d)
+
 
 
 ***
