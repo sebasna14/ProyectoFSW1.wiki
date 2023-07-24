@@ -13,7 +13,7 @@ Sebastian David Nariño Martinez
 **Lider de Proyecto**
                 
 
-![IMG-591322](https://github.com/sebasna14/ProyectoFSW1/assets/140256023/290c4acf-d786-4473-b8bf-0dd0ad2ce497) 
+![IMG-591322](`https://github.com/sebasna14/ProyectoFSW1/assets/140256023/290c4acf-d786-4473-b8bf-0dd0ad2ce497`) 
 
 Un poco sobre mi; tengo 19 años actualmente curso 4 semestres del pregrado de ingeniera de sistemas en la universidad javeriana, soy de Bogotá y vivo con mi familia en ella; soy alguien bastante disciplinado y aplicado con en general, siempre apunto a la perfección; en otros aspectos me apasiona cosas relacionadas con el diseño y el arte; un dato curioso mío es que no me gusta la comida de mar.
  ㅤ
@@ -41,7 +41,7 @@ Sebastian Andres Rodríguez Perez
 **Configuracion y Calidad**
 
 
-Info: Tengo 20 años, soy tecnico de sistemas y actualmente estudio un Pregrado de Ingenieria de Sistemas en la Pontificia Universidad Javeriana, me gustan bastante los videojuegos y les dedico algo de tiempo junto con la universidad; Todavia estoy buscando en que cosas me desempeño mejor, pero por el momento trato de aprovechar cada aprendizaje y tratar de explotarlo lo mejor posible y seguir indagando por mi cuenta, aunque por lo general domino mejor la teoria, estoy trabajando en la parte practica y por ende en el proyecto voy a dedicarme a la prueba y la configuracion de nuestro proyecto, tratare a parte de no procastinar y aprender lo posible de mis compañeros de trabajo.
+Info: Tengo 19 años, soy tecnico de sistemas y actualmente estudio un Pregrado de Ingenieria de Sistemas en la Pontificia Universidad Javeriana, me gustan bastante los videojuegos y les dedico algo de tiempo junto con la universidad; Todavia estoy buscando en que cosas me desempeño mejor, pero por el momento trato de aprovechar cada aprendizaje y tratar de explotarlo lo mejor posible y seguir indagando por mi cuenta, aunque por lo general domino mejor la teoria, estoy trabajando en la parte practica y por ende en el proyecto voy a dedicarme a la prueba y la configuracion de nuestro proyecto, tratare a parte de no procastinar y aprender lo posible de mis compañeros de trabajo.
 
 
 ***
