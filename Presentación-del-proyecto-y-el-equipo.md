@@ -26,7 +26,7 @@ Maria de los Angeles de la Rosa Ortiz
 
 <img src="https://github.com/sebasna14/ProyectoFSW1/assets/61395243/beb358ad-8fbb-467d-9fca-35608e81de33" width="300">
 
-Tengo 18 años, nací y toda mi vida antes de venir a Bogotá por la universidad he vivido en la ciudad de Barranquilla, curso 4to semestre de ingeniería de sistemas y este semestre he empezado a hacer doble programa con ingeniería industrial aprovechando la oportunidad de aprende sobre otro tema de pasión como son los procesos y la logística  detrás de la creación de nuevos productos, disfruto aprender sobre las existentes tecnologías de información crear y entender su funcionamiento, soy alguien con experiencia en diseño y dibujo así que mi responsabilidad en este trabajo es mas que nada el diseño visual del mismo así como la estructura del mismo. 
+Tengo 18 años, nací y toda mi vida antes de venir a Bogotá por la universidad he vivido en la ciudad de Barranquilla, curso 4to semestre de ingeniería de sistemas y este semestre he empezado a hacer doble programa con ingeniería industrial aprovechando la oportunidad de aprender sobre otro tema de pasión como son los procesos y la logística  detrás de la creación de nuevos productos, disfruto aprender sobre las existentes tecnologías de información crear y entender su funcionamiento, soy alguien con experiencia en diseño y dibujo así que mi responsabilidad en este trabajo es mas que nada el diseño visual del mismo así como la estructura del mismo. 
 
 ***
 Juan David Torres Chaparro 
