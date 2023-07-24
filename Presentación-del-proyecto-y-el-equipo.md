@@ -21,9 +21,12 @@ Mi rol dentro del proyecto es el **Líder** de este, mis responsabilidades gener
 
 ***
 
-Maria de los Angeles de la Rosa **Arquitectura**
+Maria de los Angeles de la Rosa Ortiz
+**Arquitectura**
 
+![IMG_7262](https://github.com/sebasna14/ProyectoFSW1/assets/61395243/0bc472e4-2721-4eb9-93fe-f46166478f72)
 
+Tengo 18 años, nací y toda mi vida antes de venir a Bogota por la universidad he vivido en la ciudad de Barranquilla, curso 4to semestre de ingeniería de sistemas y este semestre e empezado a hacer doble programa con ingeniería industrial aprovechando la oportunidad de aprende sobre otro tema de pasión como son los procesos y la logística  detrás de la creación de nuevos productos, disfruto aprender sobre las existentes tecnologías de información crear y entender su funcionamiento, soy alguien con experiencia en diseño y dibujo así que mi responsabilidad en este trabajo es mas que nada el diseño visual del mismo así como la estructura del mismo. 
 
 ***
 Juan David Torres Chaparro 
