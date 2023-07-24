@@ -15,7 +15,7 @@ Sebastian David Nariño Martinez
 
 ![IMG-591322](`https://github.com/sebasna14/ProyectoFSW1/assets/140256023/290c4acf-d786-4473-b8bf-0dd0ad2ce497`) 
 
-Un poco sobre mi; tengo 19 años actualmente curso 4 semestres del pregrado de ingeniera de sistemas en la universidad javeriana, soy de Bogotá y vivo con mi familia en ella; soy alguien bastante disciplinado y aplicado con en general, siempre apunto a la perfección; en otros aspectos me apasiona cosas relacionadas con el diseño y el arte; un dato curioso mío es que no me gusta la comida de mar.
+Un poco sobre mi; tengo 20 años actualmente curso 4 semestres del pregrado de ingeniera de sistemas en la universidad javeriana, soy de Bogotá y vivo con mi familia en ella; soy alguien bastante disciplinado y aplicado con en general, siempre apunto a la perfección; en otros aspectos me apasiona cosas relacionadas con el diseño y el arte; un dato curioso mío es que no me gusta la comida de mar.
  ㅤ
 Mi rol dentro del proyecto es el **Líder** de este, mis responsabilidades generales estarán enfocadas en administrar todas las tareas y avances que se estén llevando a cabo dentro del desarrollo del proyecto siempre escuchando y coordinando de la mejor manera al equipo para el éxito del proyecto
 
