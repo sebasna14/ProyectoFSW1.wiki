@@ -6,8 +6,9 @@ Somos Product Msjs, una abreviación corta de nuestras iniciales, nuestro equipo
 
 ***
 
-### **Product Msjs**  
+### **Product MSJS**  
 
+***
 Sebastian David Nariño Martinez
 **Lider de Proyecto**
                 
