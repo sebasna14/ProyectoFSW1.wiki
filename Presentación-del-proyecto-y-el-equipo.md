@@ -37,8 +37,11 @@ Tengo 20 años y actualmente me encuentro cursando 4to semestre de ingeniería d
 
 ***
 
-Sebastian Andres Rodríguez Perez **Configuracion y Calidad**
+Sebastian Andres Rodríguez Perez 
+**Configuracion y Calidad**
 
+
+Info: Tengo 20 años, soy tecnico de sistemas y actualmente estudio un Pregrado de Ingenieria de Sistemas en la Pontificia Universidad Javeriana, me gustan bastante los videojuegos y les dedico algo de tiempo junto con la universidad; Todavia estoy buscando en que cosas me desempeño mejor, pero por el momento trato de aprovechar cada aprendizaje y tratar de explotarlo lo mejor posible y seguir indagando por mi cuenta, aunque por lo general domino mejor la teoria, estoy trabajando en la parte practica y por ende en el proyecto voy a dedicarme a la prueba y la configuracion de nuestro proyecto, tratare a parte de no procastinar y aprender lo posible de mis compañeros de trabajo.
 
 
 ***
