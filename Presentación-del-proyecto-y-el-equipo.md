@@ -2,7 +2,7 @@
 
 Hola a Todos! Bienvenidos a nuestro proyecto el cual esta titulado ***El Desarrollo y diseño del aplicativo MExplorer*** este repositorio contendrá toda la información acerca del desarrollo y versiones de nuestro proyecto; en primer lugar se hace necesario conocer los integrantes y el nombre del equipo.
 
-Somos Product Msjs, una abreviación corta de nuestras iniciales, nuestro equipo está conformado por María De los Ángeles de la Rosa, Sebastian Andrés Rodríguez Pérez y Sebastian David Nariño Martínez, a continuación conocerán un poco de nosotros así como nuestras responsabilidades dentro del equipo
+Somos Product Msjs, una abreviación corta de nuestras iniciales, nuestro equipo está conformado por María De los Ángeles de la Rosa, Sebastian Andrés Rodríguez Pérez, Sebastian David Nariño Martínez y Carlos Esteban Mejía Coy a continuación conocerán un poco de nosotros así como nuestras responsabilidades dentro del equipo
 
 ***
 
