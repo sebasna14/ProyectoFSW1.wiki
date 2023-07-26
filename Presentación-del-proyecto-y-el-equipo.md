@@ -48,7 +48,17 @@ Info: Tengo 19 años, soy tecnico de sistemas y actualmente estudio un Pregrado 
 
 
 
+***
 
+Carlos Esteban Mejía Coy
+**Revisión y Calidad**
+
+![WhatsApp Image 2023-07-26 at 5 05 10 PM](https://github.com/sebasna14/ProyectoFSW1/assets/117192998/abba24e8-999d-4a83-a94d-94fe3fcacce1)
+
+
+Tengo 18 años, casi 19; soy de Duitama-Boyacá, ahora vivo solo en Bogotá, voy en 4to semestre de ingeniería de sistemas; siempre me ha interesado la programación, principalmente la parte web, he hecho ciertos proyectos de desarrollo web y la verdad me gusta mucho aprender nuevas tecnologías.
+
+Mi rol en este proyecto es ayudar con la revisión y calidad del proyecto.
 
 ***
 
