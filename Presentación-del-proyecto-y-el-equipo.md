@@ -49,6 +49,16 @@ Info: Tengo 19 años, soy tecnico de sistemas y actualmente estudio un Pregrado 
 
 ***
 
+Carlos Esteban Mejía Coy
+**Revisión y Calidad**
+
+Tengo 18 años, casi 19; soy de Duitama-Boyacá, ahora vivo solo en Bogotá, voy en 4to semestre de ingeniería de sistemas; siempre me ha interesado la programación, principalmente la parte web, he hecho ciertos proyectos de desarrollo web y la verdad me gusta mucho aprender nuevas tecnologías.
+
+Mi rol en este proyecto es ayudar con la revisión y calidad del proyecto.
+
+
+***
+
 Esta ha sido la presentación de nuestro equipo de trabajo con nuestras respectivas responsabilidades y roles dentro del proyecto mas adelante, se elaborara mas la idea de nuestro aplicativo MExplorer Gracias!!
 
 
