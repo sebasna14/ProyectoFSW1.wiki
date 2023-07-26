@@ -53,7 +53,7 @@ Carlos Esteban Mejía Coy
 
 
 **Revisión y Calidad**
-![WhatsApp Image 2023-07-26 at 5 05 10 PM](https://github.com/sebasna14/ProyectoFSW1/assets/117192998/303db8ed-c5bd-413b-9aa6-bae36a203409)
+
 
 
 Tengo 18 años, casi 19; soy de Duitama-Boyacá, ahora vivo solo en Bogotá, voy en 4to semestre de ingeniería de sistemas; siempre me ha interesado la programación, principalmente la parte web, he hecho ciertos proyectos de desarrollo web y la verdad me gusta mucho aprender nuevas tecnologías.
