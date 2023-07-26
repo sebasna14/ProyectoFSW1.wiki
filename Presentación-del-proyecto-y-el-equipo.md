@@ -52,7 +52,7 @@ Info: Tengo 19 años, soy tecnico de sistemas y actualmente estudio un Pregrado 
 
 Carlos Esteban Mejía Coy
 **Revisión y Calidad**
-![WhatsApp Image 2023-07-26 at 5 05 10 PM](https://github.com/sebasna14/ProyectoFSW1/assets/117192998/b4c73162-0243-43c7-8f19-cc0e3acee8b9)
+
 
 
 
